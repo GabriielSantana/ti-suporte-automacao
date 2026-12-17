@@ -1,5 +1,7 @@
 # TI Suporte — Automação e Diagnóstico
 
+![CI](https://github.com/GabriielSantana/ti-suporte-automacao/actions/workflows/ci.yml/badge.svg)
+
 Coleção de scripts e documentação de **suporte técnico e infraestrutura**, criada para automatizar as tarefas mais repetitivas do dia a dia de um analista de suporte: inventário de máquinas, diagnóstico de rede, consultas SQL de apoio e registro de incidentes resolvidos.
 
 ## Estrutura
